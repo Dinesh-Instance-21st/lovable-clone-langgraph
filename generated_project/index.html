@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Simple Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="calculator">
+        <input type="number" id="num1" placeholder="First number" class="calc-input" />
+        <input type="number" id="num2" placeholder="Second number" class="calc-input" />
+        <div class="operations">
+            <button class="op-btn" data-operator="+">+</button>
+            <button class="op-btn" data-operator="-">-</button>
+            <button class="op-btn" data-operator="*">*</button>
+            <button class="op-btn" data-operator="/">/</button>
+        </div>
+        <button id="clearBtn" class="clear-btn">Clear</button>
+        <div id="result" class="result-display">Result: <span id="resultValue">0</span></div>
+    </div>
+    <script src="script.js" defer></script>
+</body>
+</html>
